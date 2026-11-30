@@ -1,0 +1,12 @@
+{
+  "name": "wyrmfall-ashen-reach",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An original offline 3D wyvern hunt, rendered with a dependency-free WebGL engine.",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check",
+    "test": "node --test tests/*.test.mjs"
+  }
+}

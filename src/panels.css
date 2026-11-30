@@ -1,0 +1,283 @@
+#specimenPlate {
+  width:42%;
+  height:auto;
+  max-height:110px;
+  object-fit:contain
+}
+.specimen {
+  overflow:hidden
+}
+.maphud:focus-visible {
+  border-radius:6px
+}
+@supports(height:100dvh) {
+  body {
+    height:100dvh
+  }
+}
+#mapButton {
+  pointer-events:auto;
+  padding:0
+}
+#mapButton:hover .mapring {
+  border-color:var(--gold)
+}
+.gearcard em {
+  font:11px var(--mono);
+  color:#e0b780;
+  font-style:normal
+}
+.gearbuttons {
+  margin-left:auto;
+  display:flex;
+  align-items:center;
+  gap:6px
+}
+.gearbuttons button {
+  margin:0
+}
+.gearbuttons .alt:disabled {
+  border-color:transparent;
+  background:none;
+  opacity:.65
+}
+.notice {
+  line-height:1.5;
+  margin-top:13px
+}
+.contractno {
+  font:23px var(--mono);
+  color:#d6b383;
+  border-right:1px solid var(--line);
+  padding-right:14px
+}
+.specimen,.rewardseal {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:20px;
+  margin-top:14px;
+  background:linear-gradient(115deg,#61503e,#383b31);
+  border:1px solid #c8b59744
+}
+.specimen h3,.rewardseal h3,.atlas h3 {
+  margin:5px 0;
+  font-size:27px;
+  letter-spacing:-.7px
+}
+.specimen small,.movelist small {
+  color:#cec8b4
+}
+.specimen>svg {
+  width:56px;
+  height:56px;
+  color:#c6a471
+}
+.rewardseal {
+  justify-content:flex-start;
+  gap:14px;
+  margin:0 0 16px
+}
+.rewardseal>svg {
+  width:45px;
+  height:45px;
+  color:var(--gold)
+}
+.movelist {
+  border-left:2px solid #d0ab72;
+  padding:6px 13px;
+  background:#161e1877;
+  margin-top:10px
+}
+.movelist b {
+  font-size:15px
+}
+.movelist small {
+  display:block;
+  font-size:11px;
+  margin-top:4px
+}
+.movelist>div {
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+  margin:12px 0 7px
+}
+.movelist span {
+  font-size:11px;
+  color:#d4d3c4
+}
+.movelist kbd {
+  padding:2px 4px
+}
+.fieldnote {
+  padding-left:12px;
+  border-left:2px solid #d0ad71
+}
+.atlas {
+  display:flex;
+  align-items:center;
+  gap:22px
+}
+.atlas canvas {
+  width:min(49%,265px);
+  height:auto;
+  border:1px solid #a4ab9380
+}
+.legend {
+  font:12px/1.9 var(--mono);
+  color:#c8c9b9
+}
+.legend i,.legend b,.legend em,.legend strong {
+  display:inline-block;
+  text-align:center;
+  width:15px;
+  margin-right:6px;
+  font-style:normal
+}
+.legend b {
+  color:#d7966c
+}
+.legend i {
+  color:#f2ebc4
+}
+.legend strong {
+  color:#a1b791
+}
+.touchguard {
+  position:absolute;
+  right:11px;
+  bottom:63px
+}
+.gamepad .hotkeys {
+  visibility:hidden
+}
+button:active:not(:disabled) {
+  filter:brightness(1.12)
+}
+#stage,header,footer {
+  -webkit-user-select:none;
+  user-select:none
+}
+.mapring:after {
+  content:'';
+  position:absolute;
+  inset:1px;
+  border-radius:50%;
+  background:repeating-conic-gradient(from -1deg,rgba(226,225,199,.55) 0 1deg,transparent 1deg 30deg);
+  mask-image:radial-gradient(circle,transparent 65%,black 66%);
+  pointer-events:none
+}
+@media(max-width:500px) {
+  .gearcard {
+    gap:6px;
+    padding:9px
+  }
+  .gearcard strong {
+    font-size:12px
+  }
+  .gearcard>svg {
+    width:18px
+  }
+  .gearbuttons {
+    flex-direction:column-reverse;
+    gap:3px
+  }
+  .gearbuttons button {
+    font-size:10px;
+    padding:5px 8px
+  }
+  .gearbuttons .alt:disabled {
+    padding:0
+  }
+  .atlas {
+    flex-direction:column;
+    gap:12px
+  }
+  .atlas canvas {
+    width:min(72%,240px)
+  }
+  .atlas>div {
+    width:100%
+  }
+  .atlas p {
+    font-size:12px!important
+  }
+  .legend {
+    columns:2
+  }
+  .touchguard {
+    bottom:60px;
+    right:6px
+  }
+}
+@media(max-width:374px) {
+  header {
+    padding:0 7px
+  }
+  #brand div {
+    font-size:15px
+  }
+  #brand .logo {
+    width:23px
+  }
+  .brandline {
+    margin:0 4px
+  }
+  .nav {
+    padding:0 5px;
+    font-size:10px
+  }
+  .headright .iconbtn {
+    width:24px;
+    height:26px
+  }
+  .vitals {
+    width:99px
+  }
+  .loadout {
+    width:108px;
+    right:12px
+  }
+  h1 {
+    font-size:33px
+  }
+  .contract {
+    left:12px
+  }
+  .weapon strong {
+    font-size:10px
+  }
+  .loadout .weapon>svg {
+    display:none
+  }
+  .touch-actions button {
+    width:36px;
+    height:36px
+  }
+  .touch-actions button:last-child {
+    width:45px;
+    height:45px
+  }
+  .touchguard {
+    bottom:48px
+  }
+  .touch-actions {
+    right:12px
+  }
+  .taxon {
+    font-size:9px
+  }
+  .gearcard .alt,.gearcard .action {
+    font-size:10px
+  }
+}
+@media(max-height:560px) and (orientation:landscape) {
+  .touchguard {
+    bottom:49px;
+    right:4px
+  }
+  .maphud {
+    pointer-events:auto
+  }
+}
